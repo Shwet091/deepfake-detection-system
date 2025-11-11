@@ -1,0 +1,97 @@
+###############################################################
+# 🧠 Deepfake Detection System - Complete Requirements
+# Python Version: 3.12.7
+# Includes backend, model, and utility dependencies.
+# (Frontend setup instructions provided below.)
+###############################################################
+
+# -------------------------------------------------------------
+# 🚀 Backend (FastAPI + Server)
+# -------------------------------------------------------------
+fastapi==0.115.0
+uvicorn==0.30.6
+starlette==0.37.2
+aiofiles==23.2.1
+python-multipart==0.0.9
+requests==2.32.3
+
+# -------------------------------------------------------------
+# 🧩 Deep Learning Frameworks
+# -------------------------------------------------------------
+tensorflow==2.17.0
+torch==2.4.0
+torchvision==0.19.0
+
+# -------------------------------------------------------------
+# 🖼️ Image Processing & Computer Vision
+# -------------------------------------------------------------
+opencv-python==4.10.0.84
+mtcnn==0.1.1
+Pillow==10.4.0
+numpy==1.26.4
+scipy==1.13.1
+
+# -------------------------------------------------------------
+# 📊 Data Science Utilities
+# -------------------------------------------------------------
+pandas==2.2.2
+tqdm==4.66.5
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# -------------------------------------------------------------
+# 🔬 Model Development & Training (Jupyter / Notebooks)
+# -------------------------------------------------------------
+ipykernel==6.29.5
+notebook==7.2.2
+jupyterlab==4.2.5
+scikit-learn==1.5.2
+
+# -------------------------------------------------------------
+# 🧠 Model Saving, Loading, and Serialization
+# -------------------------------------------------------------
+protobuf==5.28.1
+h5py==3.11.0
+
+# -------------------------------------------------------------
+# 🧰 Utility Libraries
+# -------------------------------------------------------------
+typing-extensions==4.12.2
+pydantic==2.9.2
+pyyaml==6.0.2
+pathlib==1.0.1
+
+# -------------------------------------------------------------
+# 🧾 Logging, Debugging, and Monitoring
+# -------------------------------------------------------------
+rich==13.8.1
+colorama==0.4.6
+
+# -------------------------------------------------------------
+# 🎞️ Frame Extraction & Video Processing
+# -------------------------------------------------------------
+moviepy==1.0.3
+imageio==2.35.1
+imageio-ffmpeg==0.5.1
+
+###############################################################
+# 🌐 Frontend Setup (React + Vite)
+# -------------------------------------------------------------
+# ⚠️ The frontend uses Node.js & npm — not pip.
+# To set it up, navigate to the "frontend" folder and run:
+#
+#   npm install
+#   npm run dev
+#
+# The package.json file in frontend handles all frontend
+# dependencies such as:
+#   - react
+#   - react-dom
+#   - vite
+#   - @lottiefiles/react-lottie-player
+#   - axios (if used)
+###############################################################
+
+# -------------------------------------------------------------
+# ✅ End of Requirements
+# -------------------------------------------------------------
